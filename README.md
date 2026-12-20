@@ -1,4 +1,4 @@
-# forgecode# ForgeCode 
+# forgecode
 
 A clean-room, **zero-dependency pure Python** BYOK agentic coding CLI with MCP support and a local HTTP/WebSocket remote access bridge.
 
